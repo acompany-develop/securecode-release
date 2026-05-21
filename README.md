@@ -21,17 +21,15 @@ SecureCode は、機密ソースコードを Confidential Computing 環境に送
 
 ### macOS / Linux
 
-<!-- TODO: 公開時に install スクリプトの URL を確定 -->
 ```bash
-curl -fsSL https://raw.githubusercontent.com/acompany-develop/securecode-release/main/scripts/install.sh | sh
+curl -fsSL https://github.com/acompany-develop/securecode-release/releases/latest/download/install | bash
 ```
 
-インストール後、`securecode` コマンドが PATH に通ります。
+インストール後、`securecode` コマンドが `~/.local/bin/securecode` に配置され、PATH に通ります（既に通っていない場合は shell rc に自動追記されます）。
 
 ### Windows
 
-<!-- TODO: 公開時に Windows 配布形式を確定。Releases から zip ダウンロード or scoop bucket 等 -->
-[Releases](https://github.com/acompany-develop/securecode-release/releases) から最新版の Windows 用バイナリをダウンロードしてください。
+[Releases](https://github.com/acompany-develop/securecode-release/releases) から最新版の `securecode-windows-x64.zip`（または `-arm64`）をダウンロードし、任意の場所に展開して PATH を通してください。
 
 ### 動作要件
 
