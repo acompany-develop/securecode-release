@@ -1,0 +1,16 @@
+SecureCode
+
+Copyright (c) 2026 Acompany Inc. All rights reserved.
+
+SecureCode is a proprietary product of Acompany Inc.
+
+This repository hosts public-facing distribution artifacts (README and links to
+release binaries) for SecureCode. The applicable terms of use for the
+SecureCode software itself are provided with each release.
+
+The SecureCode binary is built on top of opencode
+(https://github.com/sst/opencode), which is distributed under the MIT License.
+The upstream MIT LICENSE file is included inside each release archive.
+
+For support or commercial inquiries, contact:
+https://www.acompany.tech/contact
