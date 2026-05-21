@@ -69,9 +69,7 @@ A TUI will start an interactive coding-assistance session.
 
 ## License
 
-- This software is distributed as a proprietary binary. The applicable license agreement is bundled with each release archive.
-- Licenses of bundled third-party dependencies are listed in the `THIRD-PARTY-LICENSES.txt` shipped with each release.
-- SecureCode is a fork built on top of [opencode](https://github.com/sst/opencode) (MIT). Upstream copyright and license information is included in `THIRD-PARTY-LICENSES.txt`.
+- SecureCode is a fork built on top of [opencode](https://github.com/sst/opencode) (MIT). Each release archive ships with the upstream MIT `LICENSE` file.
 
 ## Links
 

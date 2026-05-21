@@ -69,9 +69,7 @@ TUI が立ち上がり、対話的なコーディング支援セッションを�
 
 ## ライセンス
 
-- 本ソフトウェアは proprietary なバイナリとして配布されます。利用規約は各リリースアーカイブに同梱されています
-- 同梱する third-party 依存のライセンスは各リリースに同梱される `THIRD-PARTY-LICENSES.txt` を参照してください
-- SecureCode は [opencode](https://github.com/sst/opencode) (MIT) を基盤とした fork です。upstream の著作権・ライセンス情報は `THIRD-PARTY-LICENSES.txt` に含まれています
+- SecureCode は [opencode](https://github.com/sst/opencode) (MIT) を基盤とした fork です。リリースアーカイブには upstream の MIT `LICENSE` ファイルが同梱されています
 
 ## 関連リンク
 
