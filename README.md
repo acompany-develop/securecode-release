@@ -4,8 +4,6 @@
 
 [![SecureCode demo](https://img.youtube.com/vi/QCwp4IbuP2I/maxresdefault.jpg)](https://youtu.be/QCwp4IbuP2I?si=Qx4Za7sfdluWB0Ca)
 
-[製品サイト](https://www.acompany.tech/) | [お問い合わせ](https://www.acompany.tech/contact) | [English](./README.en.md)
-
 ## 概要
 
 SecureCode は、機密ソースコードを Confidential Computing 環境に送信し、秘匿化された実行領域で LLM 推論を行うことで、インフラ事業者やモデル提供者を含む第三者から処理中データを見えなくしたまま AI コーディング支援を提供します。
@@ -45,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/acompany-develop/securecode-release
 
 ### 1. API キーを設定
 
-SecureCode の利用には Acompany が発行する API キーが必要です。[お問い合わせフォーム](https://www.acompany.tech/contact)からご連絡ください。
+SecureCode の利用には Acompany が発行する API キーが必要です。
 
 ```bash
 export SECURECODE_API_KEY=<your-api-key>
@@ -64,7 +62,7 @@ TUI が立ち上がり、対話的なコーディング支援セッションを�
 
 ## サポート
 
-- **お問い合わせ・契約相談**: https://www.acompany.tech/contact
+- **サポート窓口**: https://www.acompany.tech/contact
 - **バグ報告 / 機能要望**: 本リポジトリの [Issues](https://github.com/acompany-develop/securecode-release/issues)
 
 ## ライセンス
@@ -73,7 +71,6 @@ TUI が立ち上がり、対話的なコーディング支援セッションを�
 
 ## 関連リンク
 
-- 製品サイト: https://www.acompany.tech/
 - プレスリリース: https://prtimes.jp/main/html/rd/p/000000128.000046917.html
 - デモ動画: https://youtu.be/QCwp4IbuP2I
 
