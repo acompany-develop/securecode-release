@@ -1,6 +1,3 @@
-> [!NOTE]
-> This repository is being prepared for public release. It will remain private until Phase 1 binary distribution begins.
-
 # SecureCode
 
 A secure coding agent from Acompany that enables AI-assisted development without exposing confidential source code.
