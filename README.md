@@ -74,4 +74,4 @@ TUI が立ち上がり、対話的なコーディング支援セッションを�
 
 ---
 
-Copyright © 2026 Acompany Inc. All rights reserved.
+Copyright © 2026 Acompany Co., Ltd. All rights reserved.
