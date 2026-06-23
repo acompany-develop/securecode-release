@@ -19,6 +19,8 @@ SecureCode は、機密ソースコードを Confidential Computing 環境に送
 
 ## インストール
 
+> SecureCode のダウンロード・インストール・実行は、[利用規約 (TERMS.md)](./TERMS.md) への同意が前提となります。インストーラおよびバイナリ初回起動時に同意を確認します。CI など非対話環境では、環境変数 `SECURECODE_ACCEPT_TERMS=1` を設定することで同意済みとして処理を継続できます。
+
 ### macOS / Linux
 
 ```bash
@@ -63,9 +65,11 @@ TUI が立ち上がり、対話的なコーディング支援セッションを�
 - **サポート窓口**: https://www.acompany.tech/contact
 - **バグ報告 / 機能要望**: 本リポジトリの [Issues](https://github.com/acompany-develop/securecode-release/issues)
 
-## ライセンス
+## ライセンス・利用規約
 
-- SecureCode は [opencode](https://github.com/sst/opencode) (MIT) を基盤とした fork です。リリースアーカイブには upstream の MIT `LICENSE` ファイルが同梱されています
+- **SecureCode 本体**: Acompany の proprietary product です。利用条件は [TERMS.md](./TERMS.md) に定めています。個人による試用・学習・評価および法人による評価利用は無償で許諾していますが、**法人による業務利用 (社内開発業務を含む) を行う場合は、別途当社との利用契約が必要です**。お問い合わせ: https://www.acompany.tech/contact
+- **upstream**: SecureCode は [opencode](https://github.com/sst/opencode) (MIT License) を基盤とした fork です。リリースアーカイブには upstream の MIT `LICENSE` および集約された `THIRD-PARTY-LICENSES.txt` が同梱されています。第三者ソフトウェアの利用については、これらに記載された各ライセンス条件が適用されます。
+- **同意取得**: 本ソフトウェアをダウンロード、インストール、または実行することにより、利用者は [TERMS.md](./TERMS.md) に同意したものとみなされます。
 
 ## 関連リンク
 

@@ -1,16 +1,24 @@
-SecureCode
+Acompanyセキュアコード
 
 Copyright (c) 2026 Acompany Co., Ltd. All rights reserved.
 
-SecureCode is a proprietary product of Acompany Co., Ltd.
+Acompanyセキュアコード is a proprietary product of Acompany Co., Ltd.
 
-This repository hosts public-facing distribution artifacts (README and links to
-release binaries) for SecureCode. The applicable terms of use for the
-SecureCode software itself are provided with each release.
+This repository hosts public-facing distribution artifacts (README, terms of
+use, and links to release binaries) for Acompanyセキュアコード. The applicable terms of
+use for the Acompanyセキュアコード software itself are set out in the TERMS.md file in
+this repository:
 
-The SecureCode binary is built on top of opencode
+  https://github.com/acompany-develop/securecode-release/blob/main/TERMS.md
+
+A copy of TERMS.md is also bundled inside each release archive. By
+downloading, installing, or running Acompanyセキュアコード, you agree to be bound by
+TERMS.md.
+
+The Acompanyセキュアコード binary is built on top of opencode
 (https://github.com/sst/opencode), which is distributed under the MIT License.
-The upstream MIT LICENSE file is included inside each release archive.
+The upstream MIT LICENSE file is included inside each release archive, and
+upstream third-party licenses are bundled as THIRD-PARTY-LICENSES.txt.
 
 For support or commercial inquiries, contact:
 https://www.acompany.tech/contact
